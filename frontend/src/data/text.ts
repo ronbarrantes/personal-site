@@ -15,7 +15,7 @@ export const hero = {
   headlineAccent: "calm, accessible",
   headlineTail: "web products people enjoy using.",
   pitch:
-    "I'm an engineer who cares a lot about UX and accessibility. I've spent seven years shipping React and TypeScript at Microsoft and at early-stage startups. Right now I'm building PaperKoi, and I'm open to a full-time role, contract work, or starting something with the right people.",
+    "I'm an engineer who cares a lot about UX and accessibility. I've spent seven years shipping React and TypeScript at Microsoft and at early-stage startups. Right now I'm building PaperKoi and Inglés With Me, and I'm open to a full-time role, contract work, or starting something with the right people.",
   photoCaption: "Ron Barrantes · UI engineer",
 };
 
@@ -33,7 +33,7 @@ export const sections: Record<
     sub: "Where I've worked, from freelance web and design work to Microsoft.",
   },
   projects: {
-    title: "Projects",
+    title: "Independent work",
     sub: "Things I've built for work, for family, and for fun.",
   },
   writing: {
@@ -236,11 +236,40 @@ export const experienceItems: WorkExperience[] = [
 
 export const portfolioItems: PortfolioItem[] = [
   {
+    name: "Inglés With Me",
+    category: "Language learning",
+    status: "In progress",
+    summary:
+      "An app that helps Spanish speakers learn English. It starts with flashcards for 300 everyday words, and Ale, an AI teacher you talk to out loud, listens to how you say things and helps you fix them.",
+    link: {
+      href: "https://ingleswith.me",
+      label: "Inglés With Me",
+    },
+    description: [
+      "I'm building this for Spanish speakers who want to practice English on their phone. The flashcards work offline and come with pronunciation hints written the way a Spanish speaker would read them, plus slow audio.",
+      "Ale is the voice teacher. You talk, Ale answers, scores how you said each word, and keeps bringing back the words you had trouble with. Beginners start out in Spanish.",
+      "Claude plays the teacher and Gemini handles the voice and the pronunciation scoring. A lot of the work has been getting the mic and audio to behave on iPhone.",
+    ],
+    tools: [
+      "react",
+      "typescript",
+      "tailwind",
+      "vite",
+      "claude",
+      "gemini",
+      "posthog",
+      "vitest",
+      "vercel",
+      "git",
+    ],
+  },
+
+  {
     name: "PaperKoi",
     category: "SaaS",
     status: "In progress",
     summary:
-      "A full-stack SaaS for bookkeeping and accounting teams: structured document requests, checklist templates, missing-item tracking, and a client portal with magic-link uploads.",
+      "A tool for bookkeepers and small accounting firms to request documents from clients, see what's still missing, and collect uploads. Clients just open a link and enter a PIN, no account needed.",
     link: {
       href: "https://paperkoi.com",
       label: "PaperKoi",
@@ -249,6 +278,7 @@ export const portfolioItems: PortfolioItem[] = [
       "This is a project I'm currently working on for firms that need a cleaner way to request, collect, and keep client documents organized.",
       "It is meant for teams like bookkeepers, tax professionals, and other admin-heavy firms that are tired of chasing files across emails, follow-ups, and random links.",
       "The goal is to give clients a simple place to upload what is needed, while giving the firm a better way to keep requests clear, track what is missing, and find documents later.",
+      "Lately I've been getting it ready for a small beta: team roles and invites, PIN lockouts on client links, iPhone photo uploads, a security review, and tests that run on every change.",
     ],
     tools: [
       "nextjs",
@@ -261,6 +291,25 @@ export const portfolioItems: PortfolioItem[] = [
       "vercel",
       "git",
     ],
+  },
+
+  {
+    name: "DAW",
+    category: "Music",
+    status: "Live",
+    summary:
+      "A small music-making app I'm writing in Rust. It has a step sequencer, built-in drums and synths, a piano roll, and a timeline for arranging songs. It runs on Windows, Mac, Linux, and in the browser.",
+    github: "https://github.com/ronbarrantes/daw",
+    link: {
+      href: "https://ronbarrantes.github.io/daw/",
+      label: "DAW",
+    },
+    description: [
+      "I wanted a lightweight DAW that runs well on my 2012 MacBook Air, so I'm building one.",
+      "I wrote the synths myself (oscillators, filters, envelopes, LFOs, FM and wavetable), and it talks MIDI to hardware like the Roland AIRA Compacts.",
+      "The same code compiles to WebAssembly, so the full app also runs in a browser, even Safari on an iPhone.",
+    ],
+    tools: ["rust", "webassembly", "githubactions", "github", "git"],
   },
   
   {
@@ -300,20 +349,6 @@ export const portfolioItems: PortfolioItem[] = [
       "github",
       "git",
     ],
-  },
-
-{
-    name: "Pattern Game",
-    category: "Hardware",
-    status: "In progress",
-    summary:
-      "A Simon-says style memory game I'm building on an ATtiny85 microcontroller in C. It's how I'm learning electronics and embedded C, one part at a time: buttons, LEDs, sound, and timers.",
-    github: "https://github.com/ronbarrantes/pattern-game",
-    description: [
-      "A battery-powered pattern game built on an ATtiny85, written in C and flashed through an Arduino.",
-      "I'm building it to learn embedded C and electronics well enough to explain and debug each part myself.",
-    ],
-    tools: ["c", "arduino", "github", "git"],
   },
 
   // {

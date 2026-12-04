@@ -49,6 +49,13 @@ const iconLabels: Partial<Record<IconsLisType, string>> = {
   vercel: "Vercel",
   vite: "Vite",
   wordpress: "WordPress",
+  rust: "Rust",
+  webassembly: "WebAssembly",
+  githubactions: "GitHub Actions",
+  vitest: "Vitest",
+  posthog: "PostHog",
+  claude: "Claude",
+  gemini: "Gemini",
 };
 
 export const getIconLabel = (name: IconsLisType) => iconLabels[name] ?? name;
